@@ -1,0 +1,29 @@
+{
+  "name": "hw26",
+  "version": "1.0.0",
+  "description": "",
+  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /hwjs26/",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vova-Kachur/hw26.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vova-Kachur/hw26/issues"
+  },
+  "homepage": "https://github.com/Vova-Kachur/hw26#readme",
+  "dependencies": {
+    "basiclightbox": "^5.0.4",
+    "parcel": "^2.16.4"
+  }
+}
